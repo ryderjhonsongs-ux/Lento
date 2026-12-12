@@ -1,6 +1,0 @@
-pyproject.toml
-Lento/__init__.py
-TypingMachine.egg-info/PKG-INFO
-TypingMachine.egg-info/SOURCES.txt
-TypingMachine.egg-info/dependency_links.txt
-TypingMachine.egg-info/top_level.txt
